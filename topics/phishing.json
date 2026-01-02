@@ -1,0 +1,425 @@
+{
+  "topic": "Phishing & Social Engineering",
+  "questions": [
+    {
+      "question": "What is phishing?",
+      "options": [
+        "A type of virus",
+        "A way to steal information by pretending to be trusted",
+        "A firewall technique",
+        "A password manager"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which is a common sign of a phishing email?",
+      "options": [
+        "Correct grammar",
+        "Personalized greeting",
+        "Urgent message asking for immediate action",
+        "Official company logo"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What should you do if you receive a suspicious email asking for credentials?",
+      "options": [
+        "Reply with correct information",
+        "Click the link to verify",
+        "Ignore or report the email",
+        "Forward to friends"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Phishing mainly targets which information?",
+      "options": [
+        "Screen size",
+        "Passwords and personal data",
+        "Wallpaper settings",
+        "Browser themes"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which communication channel is commonly used for phishing?",
+      "options": [
+        "Email",
+        "Printer",
+        "Keyboard",
+        "Monitor"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is spear phishing?",
+      "options": [
+        "Random phishing attacks",
+        "Targeted phishing aimed at specific individuals",
+        "Phishing using malware",
+        "Phishing over phone only"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is smishing?",
+      "options": [
+        "Phishing via SMS messages",
+        "Phishing via emails",
+        "Phone call scams",
+        "Malware attack"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is vishing?",
+      "options": [
+        "Phishing via phone calls",
+        "Phishing via SMS",
+        "Phishing via email",
+        "Safe calling"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Why do phishing emails create urgency?",
+      "options": [
+        "To look professional",
+        "To make users panic and act quickly",
+        "To improve readability",
+        "To slow down users"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which email subject is most suspicious?",
+      "options": [
+        "Monthly newsletter",
+        "Your invoice",
+        "URGENT: Account will be closed",
+        "Meeting agenda"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What should you check first in a suspicious email?",
+      "options": [
+        "Font style",
+        "Sender email address",
+        "Image quality",
+        "Text color"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which URL is more suspicious?",
+      "options": [
+        "https://bank.com/login",
+        "https://secure-bank-login.com.fake",
+        "https://google.com",
+        "https://gov.pk"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why are shortened links risky?",
+      "options": [
+        "They load slowly",
+        "They hide the real destination",
+        "They use more data",
+        "They are outdated"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is social engineering?",
+      "options": [
+        "Network configuration",
+        "Manipulating people to give sensitive information",
+        "Software testing",
+        "Database encryption"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Social engineering attacks rely mostly on?",
+      "options": [
+        "Strong encryption",
+        "Human trust and emotions",
+        "Firewalls",
+        "Antivirus software"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which emotion is commonly exploited in phishing?",
+      "options": [
+        "Calmness",
+        "Urgency or fear",
+        "Happiness",
+        "Curiosity only"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is a fake login page used for phishing called?",
+      "options": [
+        "Secure page",
+        "Mirror site",
+        "Phishing page",
+        "Admin panel"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which practice helps prevent phishing?",
+      "options": [
+        "Clicking unknown links",
+        "Verifying links before clicking",
+        "Sharing passwords",
+        "Disabling security alerts"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What should you do if you clicked a phishing link accidentally?",
+      "options": [
+        "Ignore it",
+        "Change passwords immediately",
+        "Share link with others",
+        "Turn off system"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why should organizations conduct phishing awareness training?",
+      "options": [
+        "For fun",
+        "To reduce human-related security risks",
+        "To slow down work",
+        "To avoid updates"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which attachment type is most risky in phishing emails?",
+      "options": [
+        ".txt",
+        ".jpg",
+        ".exe",
+        ".pdf"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is a common phishing attachment trick?",
+      "options": [
+        "Invoice or receipt file",
+        "Image gallery",
+        "Music file",
+        "System update"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Why do attackers impersonate banks or companies?",
+      "options": [
+        "They like logos",
+        "People trust known organizations",
+        "They want publicity",
+        "They test systems"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which is a safe response to a phishing attempt?",
+      "options": [
+        "Reply angrily",
+        "Click and check",
+        "Report to IT or security team",
+        "Forward to colleagues"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What does a phishing website usually ask for?",
+      "options": [
+        "Weather info",
+        "Login credentials",
+        "Public news",
+        "Blog comments"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which domain looks suspicious?",
+      "options": [
+        "paypal.com",
+        "paypaI.com",
+        "google.com",
+        "amazon.com"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why should you hover over links before clicking?",
+      "options": [
+        "To see design",
+        "To check actual URL",
+        "To load faster",
+        "To save data"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is business email compromise (BEC)?",
+      "options": [
+        "Email server crash",
+        "Attacking businesses via fake emails",
+        "Email encryption",
+        "Spam filtering"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which user is most at risk of social engineering?",
+      "options": [
+        "Alert users",
+        "Untrained users",
+        "Security teams",
+        "System admins"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why should you verify requests for sensitive actions?",
+      "options": [
+        "To delay work",
+        "To prevent fraud",
+        "To annoy users",
+        "To test emails"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which is an example of social engineering?",
+      "options": [
+        "SQL injection",
+        "Fake support call asking for password",
+        "DDoS attack",
+        "Encryption"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What should you do if someone asks for your OTP?",
+      "options": [
+        "Share quickly",
+        "Ignore or refuse",
+        "Send later",
+        "Post online"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why is MFA useful against phishing?",
+      "options": [
+        "It removes passwords",
+        "It adds extra protection even if password is stolen",
+        "It slows login",
+        "It disables accounts"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which greeting is suspicious in a work email?",
+      "options": [
+        "Hi Ahmed",
+        "Dear Employee",
+        "Hello Team",
+        "Good morning"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why should you not trust emails based only on logos?",
+      "options": [
+        "Logos load slowly",
+        "Logos can be easily copied",
+        "Logos increase size",
+        "Logos expire"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the safest way to access your bank website?",
+      "options": [
+        "Click email link",
+        "Search on Google",
+        "Type URL manually",
+        "Use social media link"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is a red flag in phishing messages?",
+      "options": [
+        "Spelling mistakes",
+        "Clear contact info",
+        "Proper grammar",
+        "Known sender"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Why do attackers use social media for phishing?",
+      "options": [
+        "For entertainment",
+        "To gather personal information",
+        "To improve profiles",
+        "To send updates"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What should you do if a message sounds too good to be true?",
+      "options": [
+        "Trust it",
+        "Share it",
+        "Be suspicious",
+        "Reply fast"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which is a safe habit against social engineering?",
+      "options": [
+        "Trust everyone",
+        "Verify before acting",
+        "Ignore security training",
+        "Share credentials"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What role does awareness play in preventing phishing?",
+      "options": [
+        "No role",
+        "Small role",
+        "Major role",
+        "Negative role"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which action best protects against phishing?",
+      "options": [
+        "Strong passwords only",
+        "Antivirus only",
+        "Awareness + MFA + caution",
+        "Ignoring emails"
+      ],
+      "answer": 2
+    }
+  ]
+}

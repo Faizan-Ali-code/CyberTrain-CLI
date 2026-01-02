@@ -1,0 +1,435 @@
+{
+  "topic": "Data Privacy & Digital Footprint",
+  "questions": [
+    {
+      "question": "What is digital footprint?",
+      "options": [
+        "Your computer size",
+        "Your online activity trail",
+        "Your password history",
+        "Your IP address only"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which information should NOT be shared publicly on social media?",
+      "options": [
+        "Favorite food",
+        "Hobbies",
+        "CNIC number",
+        "Movie preferences"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Public Wi-Fi is risky because:",
+      "options": [
+        "It is slow",
+        "Anyone can intercept your data",
+        "It blocks websites",
+        "It requires login"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is personal data?",
+      "options": [
+        "Weather information",
+        "Information that identifies a person",
+        "Website design",
+        "Computer speed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which is an example of personal data?",
+      "options": [
+        "Browser theme",
+        "Email address",
+        "Screen size",
+        "Wallpaper"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What does data privacy focus on?",
+      "options": [
+        "Speed of internet",
+        "Protecting personal information",
+        "Gaming performance",
+        "Device storage"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which is safe to share online?",
+      "options": [
+        "ATM PIN",
+        "Home address",
+        "Public achievement",
+        "CNIC photo"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is a digital footprint created by?",
+      "options": [
+        "Only logging in",
+        "Online searches and social media activity",
+        "Computer hardware",
+        "Operating system only"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is an active digital footprint?",
+      "options": [
+        "Data collected without your knowledge",
+        "Data you intentionally share online",
+        "Offline activities",
+        "Deleted files"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is a passive digital footprint?",
+      "options": [
+        "Data collected without you actively sharing",
+        "Posting on social media",
+        "Sending emails",
+        "Uploading photos"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which platform collects user data?",
+      "options": [
+        "Social media apps",
+        "Offline notebooks",
+        "Printed books",
+        "Calculators"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Why should privacy settings be reviewed?",
+      "options": [
+        "For design changes",
+        "To control who sees your data",
+        "To speed up apps",
+        "To remove ads"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which setting improves account privacy?",
+      "options": [
+        "Public profile",
+        "Private profile",
+        "Sharing location",
+        "Auto-tagging"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is location tracking?",
+      "options": [
+        "Finding Wi-Fi speed",
+        "Tracking where you go using apps",
+        "Tracking battery",
+        "Tracking screen time"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why should location sharing be limited?",
+      "options": [
+        "It drains battery only",
+        "It can expose your real-time movements",
+        "It slows phone",
+        "It blocks apps"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is data breach?",
+      "options": [
+        "Slow internet",
+        "Unauthorized access to data",
+        "System update",
+        "File backup"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What should you do if your data is leaked?",
+      "options": [
+        "Ignore it",
+        "Change passwords and report",
+        "Share on social media",
+        "Delete apps only"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why should strong passwords be used for privacy?",
+      "options": [
+        "They look good",
+        "They protect personal accounts",
+        "They slow login",
+        "They use less data"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is two-factor authentication useful for?",
+      "options": [
+        "Extra security for accounts",
+        "Sharing accounts",
+        "Removing passwords",
+        "Reducing storage"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which app permission should be questioned?",
+      "options": [
+        "Calculator asking for contacts",
+        "Camera asking for camera access",
+        "Maps asking for location",
+        "Browser asking for internet"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Why should app permissions be checked?",
+      "options": [
+        "To improve design",
+        "To prevent unnecessary data access",
+        "To speed up phone",
+        "To increase storage"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Cookies on websites are mainly used for:",
+      "options": [
+        "Baking",
+        "Tracking and storing user preferences",
+        "Hacking devices",
+        "Formatting pages"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is tracking cookie?",
+      "options": [
+        "Food item",
+        "A file that tracks user behavior online",
+        "Virus",
+        "Antivirus feature"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which browser mode improves privacy?",
+      "options": [
+        "Normal mode",
+        "Incognito/Private mode",
+        "Fullscreen mode",
+        "Gaming mode"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What does incognito mode NOT do?",
+      "options": [
+        "Hide browsing from ISP",
+        "Delete local history",
+        "Prevent saving cookies locally",
+        "Hide activity from other users on same device"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Why should you log out from shared computers?",
+      "options": [
+        "To save power",
+        "To protect your accounts",
+        "To speed browser",
+        "To clear screen"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which is unsafe online behavior?",
+      "options": [
+        "Using MFA",
+        "Oversharing personal details",
+        "Private profiles",
+        "Strong passwords"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is oversharing?",
+      "options": [
+        "Sharing news",
+        "Sharing too much personal information",
+        "Sharing files",
+        "Sharing passwords securely"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why should old accounts be deleted?",
+      "options": [
+        "They look bad",
+        "They can be misused if breached",
+        "They slow internet",
+        "They use battery"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which practice helps reduce digital footprint?",
+      "options": [
+        "Posting daily",
+        "Limiting social media sharing",
+        "Using public Wi-Fi",
+        "Ignoring settings"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is identity theft?",
+      "options": [
+        "Stealing hardware",
+        "Using someone’s personal data illegally",
+        "Deleting accounts",
+        "Hacking Wi-Fi"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why is identity theft dangerous?",
+      "options": [
+        "It slows systems",
+        "It can cause financial and personal loss",
+        "It improves privacy",
+        "It fixes bugs"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which document is most sensitive?",
+      "options": [
+        "Resume",
+        "CNIC",
+        "Blog post",
+        "Public certificate"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What should you do before uploading personal documents online?",
+      "options": [
+        "Upload publicly",
+        "Check website security and necessity",
+        "Share link openly",
+        "Disable privacy"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is data minimization?",
+      "options": [
+        "Collecting all data",
+        "Collecting only necessary data",
+        "Deleting databases",
+        "Reducing storage"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why should companies follow data privacy laws?",
+      "options": [
+        "For fun",
+        "To protect user rights and data",
+        "To slow services",
+        "To collect more data"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which is a common data privacy law?",
+      "options": [
+        "HTTP",
+        "GDPR",
+        "TCP",
+        "DNS"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why should you review social media posts from past?",
+      "options": [
+        "For entertainment",
+        "They contribute to digital footprint",
+        "They increase likes",
+        "They improve speed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the safest way to manage privacy online?",
+      "options": [
+        "Ignore privacy",
+        "Be aware and cautious",
+        "Share everything",
+        "Disable security"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which action improves online privacy the most?",
+      "options": [
+        "Using public Wi-Fi",
+        "Strong passwords and privacy settings",
+        "Sharing location",
+        "Clicking ads"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why should devices be locked with PIN or biometric?",
+      "options": [
+        "For style",
+        "To prevent unauthorized access",
+        "To save battery",
+        "To speed phone"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the long-term impact of digital footprint?",
+      "options": [
+        "No impact",
+        "It can affect reputation and opportunities",
+        "It deletes automatically",
+        "It improves privacy"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which habit best protects data privacy?",
+      "options": [
+        "Trusting all apps",
+        "Awareness and careful sharing",
+        "Ignoring permissions",
+        "Public profiles"
+      ],
+      "answer": 1
+    }
+  ]
+}

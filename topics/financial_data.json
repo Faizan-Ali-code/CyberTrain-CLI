@@ -1,0 +1,58 @@
+{
+  "topic": "Financial & Sensitive Data Security",
+  "questions": [
+    {
+      "question": "Which of the following is considered sensitive financial data?",
+      "options": [
+        "Email address",
+        "Debit card number",
+        "Browser version",
+        "Screen resolution"
+      ],
+      "answer": 1,
+      "explanation": "Debit card numbers can be misused for unauthorized transactions and financial fraud."
+    },
+    {
+      "question": "Is it safe to store credit card details in plain text?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "explanation": "Plain text storage allows attackers to read card details easily if data is leaked."
+    },
+    {
+      "question": "What is the safest way to store user passwords?",
+      "options": [
+        "Plain text",
+        "Encrypted reversible format",
+        "Hashed with salt",
+        "In browser local storage"
+      ],
+      "answer": 2,
+      "explanation": "Hashing with salt ensures passwords cannot be reversed even if the database is compromised."
+    },
+    {
+      "question": "Why should financial data be encrypted?",
+      "options": [
+        "To make it look complex",
+        "To reduce storage size",
+        "To prevent unauthorized access",
+        "To improve UI design"
+      ],
+      "answer": 2,
+      "explanation": "Encryption protects data so that even if intercepted, it cannot be read by attackers."
+    },
+    {
+      "question": "Which environment should never contain real financial data?",
+      "options": [
+        "Production",
+        "Testing",
+        "Encrypted vault",
+        "Secure backup"
+      ],
+      "answer": 1,
+      "explanation": "Test environments are often less secure and should not contain real customer financial data."
+    }
+  ]
+}
